@@ -4,7 +4,7 @@
     text-decoration: none;
     padding: 10px;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    margin-left: 8.5%;
+    margin-left: 7%;
 }
 
 .a1:hover {
@@ -186,7 +186,7 @@ nav {
 }
 
 #div3 {
-    height: 2300px;
+    height: 2190px;
     background-color: black;
     color: white;
 
@@ -266,10 +266,10 @@ nav {
 }
 
 #feat1 {
-    width: 52vh;
+    width: 25%;
     margin-top: 50px;
     border: 1px solid white;
-    height: 82vh;
+    height: 560px;
     margin-left: 6%;
     border-radius: 10px;
     box-shadow: 1px 1px 20px rgb(242, 9, 242);
@@ -277,10 +277,10 @@ nav {
 }
 
 #feat2 {
-    width: 52vh;
+    width: 25%;
     margin-top: 50px;
     border: 1px solid white;
-    height: 82vh;
+    height: 560px;
     margin-left: 6%;
     border-radius: 10px;
     box-shadow: 1px 1px 20px rgb(242, 9, 242);
@@ -376,7 +376,6 @@ input:active {
 #p2 {
     margin-left: 7%;
     margin-top: 0%;
-
 
 }
 
